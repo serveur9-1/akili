@@ -1,0 +1,47 @@
+{
+    "development": {
+        "PORT": 5962,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akiligatewayDev?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "JWT_EXP": "2h",
+        "JWT_EXP_REF": "10d",
+        "APP_URI_ADMIN":"kambigo@@",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "paiementInterface": "http://localhost:4200",
+        "msecureencrypt": "http://localhost:5961/api/securty/encryptdata",
+        "msecuredecrypt": "http://localhost:5961/api/securty/decryptdata",
+        "mcoreBaseUrl": "http://localhost:5963/api"
+    },
+    "production": {
+        "PORT": 5962,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akiligatewayDev?retryWrites=true&w=majorityd",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "JWT_EXP": "2h",
+        "APP_URI_ADMIN":"kambigo@@",
+        "JWT_EXP_REF": "10d",
+        "msecureencrypt": "http://localhost:5961/api/securty/encryptdata",
+        "msecuredecrypt": "http://localhost:5961/api/securty/decryptdata",
+        "mcoreBaseUrl": "http://localhost:5963/api"
+    },
+    "preproduction": {
+        "PORT": 5962,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akiligatewayDev?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "JWT_EXP": "2h",
+        "JWT_EXP_REF": "10d",
+        "APP_URI_ADMIN":"kambigo@@",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "lien_password_out": "http://194.163.149.135:7040/password-update/",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "msecureencrypt": "http://localhost:5961/api/securty/encryptdata",
+        "msecuredecrypt": "http://localhost:5961/api/securty/decryptdata",
+        "mcoreBaseUrl": "http://localhost:5963/api"
+    }
+}

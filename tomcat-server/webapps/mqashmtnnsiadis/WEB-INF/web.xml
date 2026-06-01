@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    <filter>
+        <filter-name>CORSFilter</filter-name>
+        <filter-class>com.mqash.billing.CORSFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>CORSFilter</filter-name>
+        <servlet-name>GetBill, InstantNotificationPayment</servlet-name>
+    </filter-mapping>
+    <servlet>
+        <servlet-name>mqashs</servlet-name>
+        <servlet-class>com.mqash.main.MqashUssdReceiver</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>InstantPaymentNotificationService</servlet-name>
+        <servlet-class>com.mqash.billing.InstantPaymentNotificationService</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>GetBill</servlet-name>
+        <servlet-class>com.mqash.billing.GetBill</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>InstantNotificationPayment</servlet-name>
+        <servlet-class>com.mqash.billing.InstantNotificationPayment</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>mqashs</servlet-name>
+        <url-pattern>/mqash</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>InstantPaymentNotificationService</servlet-name>
+        <url-pattern>/InstantPaymentNotificationService</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>GetBill</servlet-name>
+        <url-pattern>/GetBill</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>InstantNotificationPayment</servlet-name>
+        <url-pattern>/InstantNotificationPayment</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+</web-app>

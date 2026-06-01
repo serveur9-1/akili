@@ -1,0 +1,53 @@
+{
+    "development": {
+        "PORT": 5963,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akiligatewayDev?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "JWT_EXP": "2h",
+        "JWT_EXP_REF": "10d",
+        "APP_URI_ADMIN":"kambigo@@",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "lien_password_in": "http://194.163.149.135:7040/#/reset-password/",
+        "lien_Horeb": "http://194.163.149.135:7040/",
+        "lien_password_out": "http://194.163.149.135:7040/password-update/",
+        "msecure": "http://194.163.149.135:9999/api/chiffrement/crypter",
+        "msecuredecrypt": "http://194.163.149.135:9999/api/chiffrement/decrypter"
+    },
+    "production": {
+        "PORT": 5963,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akiligatewayProd?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "JWT_EXP": "2h",
+        "APP_URI_ADMIN":"kambigo@@",
+        "JWT_EXP_REF": "10d",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "lien_password_in": "http://194.163.149.135:7040/#/reset-password/",
+        "lien_Horeb": "http://194.163.149.135:7040/",
+        "lien_password_out": "http://194.163.149.135:7040/password-update/",
+        "msecure": "http://194.163.149.135:9999/api/chiffrement/crypter",
+        "msecuredecrypt": "http://194.163.149.135:9999/api/chiffrement/decrypter"
+    },
+    "preproduction": {
+        "PORT": 5963,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akiligatewayPreprod?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "JWT_EXP": "2h",
+        "JWT_EXP_REF": "10d",
+        "APP_URI_ADMIN":"kambigo@@",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "lien_password_in": "http://194.163.149.135:7040/#/reset-password/",
+        "lien_Horeb": "http://194.163.149.135:7040/",
+        "lien_password_out": "http://194.163.149.135:7040/password-update/",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "msecure": "http://194.163.149.135:9999/api/chiffrement/crypter",
+        "msecuredecrypt": "http://194.163.149.135:9999/api/chiffrement/decrypter"
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "development": {
+        "PORT": 7600,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akilipayOrangeCIVConnector-dev?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "SUBSCRIPTION_KEY":"3368ebb52d44478e9784ce319ae54175",
+        "SUBSCRIPTION_PRIMARY_KEY": "4b20e8334dec4ec8996a0db4bb2f41ff",
+        "SUBSCRIPTION_SECONDARY_KEY": "0a023b33389e43b99428a4785ba24cd8",
+        "API_USER": "",
+        "API_KEY": "",
+        "JWT_EXP": "2h",
+        "JWT_EXP_REF": "10d",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "om_merchendKey": "e2f9fb4f",
+        "om_authorization":"Basic NzZFVExHZjU2c05BdGN0cVVEYnFWNmdHUG5tb1FZNkI6aEd3RW9vR3FWc1FrV0EwdA=="
+        
+    },
+    "production": {
+        "PORT": 7600,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akilipayOrangeCIVConnector-preprod?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "SESSION_SECRET": "st4r3tO1l3@supreme@allmignty#123_Akili|Session",
+        "JWT_EXP": "2h",
+        "JWT_EXP_REF": "10d",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "om_merchendKey": "e2f9fb4f",
+        "om_authorization":"Basic NzZFVExHZjU2c05BdGN0cVVEYnFWNmdHUG5tb1FZNkI6aEd3RW9vR3FWc1FrV0EwdA=="
+        
+    },
+    "preproduction": {
+        "PORT": 7600,
+        "MONGODB_URI": "mongodb+srv://smaug:08074105azertyuiop@cluster0.dvi7kck.mongodb.net/akilipayOrangeCIVConnector-preprod?retryWrites=true&w=majority",
+        "JWT_SECRET": "st4r3tO1l3@supreme@allmignty#123_",
+        "JWT_SECRET_REF": "st4r3tO1l3@supreme@allmignty#123_@@_akilidevrefresh3",
+        "JWT_EXP": "2h",
+        "JWT_EXP_REF": "10d",
+        "email_adresse": "NePasRepondre.test@akilicorp.com",
+        "email_password": "$12345678",
+        "om_merchendKey": "e2f9fb4f",
+        "om_authorization":"Basic NzZFVExHZjU2c05BdGN0cVVEYnFWNmdHUG5tb1FZNkI6aEd3RW9vR3FWc1FrV0EwdA=="
+        
+    }
+}
